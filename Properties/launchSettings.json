@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FolderBackupApp": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\veselin.ivanov\\Downloads  C:\\Users\\veselin.ivanov\\Destination"
+    }
+  }
+}
